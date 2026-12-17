@@ -16,18 +16,20 @@ HTML, CSS e JavaScript puros, sem dependências. Publicação em Cloudflare Work
 
 ## Estrutura
 - `index.html`: o site completo (página única).
-- `worker.mjs`: Worker que serve o mesmo HTML (conteúdo embutido).
+- `README.md`: este documento.
+
+Observação: o script do Worker usado na publicação (que serve o mesmo HTML embutido) foi enviado diretamente à Cloudflare por API e não está versionado neste repositório.
 
 ## Execução local
 Abra `index.html` no navegador. É preciso internet para carregar a logo e as miniaturas.
 
 ## Publicação
-O Worker `laboratorio-montana` foi enviado pela API da Cloudflare (script `worker.mjs`) e ativado em workers.dev. Ao alterar `index.html`, o HTML embutido em `worker.mjs` precisa ser atualizado antes de um novo deploy.
+O Worker `laboratorio-montana` foi enviado pela API da Cloudflare e ativado em workers.dev. O Worker embute o conteúdo de `index.html`; ao alterar o arquivo, é preciso gerar e enviar um novo deploy do Worker.
 
 ## Testes feitos
 - Todas as URLs de imagens (logo e 13 miniaturas) retornaram 200 e são imagens.
 - Verificação de sintaxe do JavaScript.
-- Abertura da URL publicada (ver documento de entrega).
+- Abertura da URL publicada por requisição HTTP (ver documento de entrega).
 
 ## Limitações
 - As cores são aproximações: média do centro de cada miniatura oficial misturada com um tom de madeira crua. O resultado real depende da madeira, da preparação e da aplicação.
